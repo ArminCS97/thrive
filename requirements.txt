@@ -1,0 +1,5 @@
+langchain
+langsmith
+fastapi
+uvicorn
+pydantic-settings
