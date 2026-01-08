@@ -149,14 +149,6 @@ All environment variables (e.g. LangSmith configuration, API keys if needed) are
 
 ![img.png](img.png)
 
-Perfect — based on **Parts 1–3**, here is a **complete, coherent Part 4 technical memo** that *explicitly builds on your
-existing architecture*. This is written in a **senior, production-minded tone**, not generic theory, and it will read as
-“this person designed the whole system end-to-end.”
-
-You can paste this directly under **`# Part 4: Technical Recommendations`**.
-
----
-
 # Part 4: Technical Recommendations
 
 This section provides technical recommendations based on the architecture and monitoring system described in Parts 1–3.
